@@ -137,3 +137,15 @@ JWT_SECRET=your_jwt_secret
 ## 🎯 Project Goals
 
 This project aims to provide a complete pet adoption management solution while demonstrating modern web development practices, secure authentication, role-based functionality, RESTful API integration, and responsive user interface design.
+
+---
+
+## 👨‍💻 Author
+
+**Md Waheduzzaman**
+
+- **Portfolio:** [@Md Waheduzzaman](https://waheduzzaman.vercel.app/)
+- **LinkedIn:** [Md Waheduzzaman](https://www.linkedin.com/in/waheduzzaman-md)
+
+---
+
